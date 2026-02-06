@@ -1,0 +1,153 @@
+:root {
+  --gold: gold;
+  --dark: #0a0a0a;
+}
+
+/* RESET */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, sans-serif;
+  color: white;
+  min-height: 100vh;
+
+  background:
+    radial-gradient(circle at 25% 25%, gold 0.6vw, transparent 0.7vw),
+    radial-gradient(circle at 75% 75%, crimson 0.6vw, transparent 0.7vw),
+    linear-gradient(135deg, darkred, black);
+
+  background-size: 8vw 8vw;
+  background-attachment: fixed;
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+  background: rgba(0,0,0,0.8);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.brand img {
+  width: 180px;
+  height: 100px;
+  align-items;:: center;
+  position:fixed;
+}
+
+.nav-links a, nav button {
+  color: white;
+  margin-left: 1rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 4rem 1rem;
+  background: linear-gradient(to right, darkred, gold);
+}
+
+/* LAYOUT */
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 2rem;
+}
+
+.card {
+  background: rgba(0,0,0,0.6);
+  padding: 2rem;
+  border-radius: 1rem;
+  margin-bottom: 2rem;
+}
+
+/* ABOUT */
+.artist-photo {
+  width: 150px;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+}
+
+/* GALLERY */
+.filters button {
+  margin-right: 0.5rem;
+}
+
+#gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.gallery-item {
+  background: rgba(255,255,255,0.1);
+  padding: 1rem;
+  border-radius: 1rem;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+/* UPLOAD */
+.upload-zone {
+  border: 2px dashed gold;
+  padding: 1.5rem;
+  text-align: center;
+  cursor: pointer;
+}
+
+.upload-zone img {
+  max-width: 100%;
+  margin-top: 1rem;
+}
+
+/* WHATSAPP */
+.whatsapp-btn {
+  display: inline-block;
+  padding: 0.8rem 1.2rem;
+  background: #25D366;
+  color: black;
+  font-weight: bold;
+  border-radius: 0.5rem;
+  text-decoration: none;
+}
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.8);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal img {
+  max-width: 95%;
+  max-height: 95%;
+}
+
+.modal.active { display: flex; }
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  body { background-size: 12vw 12vw; }
+}
+.footer {
+  text-align: center
+.
+}
